@@ -1,0 +1,62 @@
+POPMUNDO REHBERİ - BÖLÜM 2: POPMUNDO ŞEHİR LİSTESİ
+
+Popmundo'da bulunan tüm şehirler ve özellikleri aşağıda listelenmiştir:
+
+AVRUPA ŞEHİRLERİ:
+- Amsterdam: +60 (Yaz saati: +120)
+- Ankara: +180 (Yaz saati: +180)
+- Antalya: +180 (Yaz saati: +180)
+- Bakü: +240 (Yaz saati: +240)
+- Barcelona: +60 (Yaz saati: +120)
+- Belgrad: +60 (Yaz saati: +120)
+- Berlin: +60 (Yaz saati: +120)
+- Brüksel: +60 (Yaz saati: +120)
+- Bükreş: +120 (Yaz saati: +180)
+- Budapeşte: +60 (Yaz saati: +120)
+- Dubrovnik: +60 (Yaz saati: +120)
+- Glasgow: 0 (Yaz saati: +60)
+- Helsinki: +120 (Yaz saati: +180)
+- İstanbul: +180 (Yaz saati: +180)
+- İzmir: +180 (Yaz saati: +180)
+- Kiev: +120 (Yaz saati: +180)
+- Kopenhag: +60 (Yaz saati: +120)
+- Londra: 0 (Yaz saati: +60)
+- Madrid: +60 (Yaz saati: +120)
+- Milano: +60 (Yaz saati: +120)
+- Moskova: +180 (Yaz saati: +180)
+- Paris: +60 (Yaz saati: +120)
+- Porto: 0 (Yaz saati: +60)
+- Roma: +60 (Yaz saati: +120)
+- Saraybosna: +60 (Yaz saati: +120)
+- Sofya: +120 (Yaz saati: +180)
+- Stockholm: +60 (Yaz saati: +120)
+- Tallinn: +120 (Yaz saati: +180)
+- Tromsø: +60 (Yaz saati: +120)
+- Varşova: +60 (Yaz saati: +120)
+- Vilnius: +120 (Yaz saati: +180)
+
+AFRİKA ŞEHİRLERİ:
+- Johannesburg: +120 (Yaz saati: +120)
+
+AMERİKA ŞEHİRLERİ:
+- Buenos Aires: -180 (Yaz saati: -180)
+- Chicago: -360 (Yaz saati: -300)
+- Los Angeles: -480 (Yaz saati: -420)
+- Mexico City: -360 (Yaz saati: -300)
+- Montreal: -300 (Yaz saati: -240)
+- Nashville: -360 (Yaz saati: -300)
+- New York: -300 (Yaz saati: -240)
+- Rio de Janeiro: -180 (Yaz saati: -180)
+- São Paulo: -180 (Yaz saati: -180)
+- Seattle: -480 (Yaz saati: -420)
+- Toronto: -300 (Yaz saati: -240)
+
+ASYA VE OKYANUSYA ŞEHİRLERİ:
+- Cakarta: +420 (Yaz saati: +420)
+- Manila: +480 (Yaz saati: +480)
+- Melbourne: +600 (Yaz saati: +660)
+- Şanghay: +480 (Yaz saati: +480)
+- Singapur: +480 (Yaz saati: +480)
+- Tokyo: +540 (Yaz saati: +540)
+
+NOT: Yaz saati uygulaması olan şehirlerde, yaz aylarında saat farkı değişmektedir. Türkiye şehirleri (İstanbul, Ankara, İzmir, Antalya) yaz/kış saati uygulaması yapmamaktadır ve sürekli +180 (UTC+3) saat dilimindedir.

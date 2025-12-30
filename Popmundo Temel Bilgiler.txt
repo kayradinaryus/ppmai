@@ -1,0 +1,66 @@
+POPMUNDO REHBERİ - BÖLÜM 3: OYUNA BAŞLAMA VE TEMEL BİLGİLER
+
+OYUNA KAYIT OLMA
+1. Popmundo.com adresine gidin
+2. Kayıt formunu doldurun (kullanıcı adı, e-posta, şifre)
+3. E-posta adresinizi doğrulayın
+4. Karakterinizi yaratın:
+   - İsim ve soyisim seçin
+   - Cinsiyet belirleyin
+   - Doğum tarihi seçin (karakterin yaşını belirler)
+   - Başlangıç şehrini seçin
+   - Müzik türünü seçin (başlangıç hediyesi için)
+   - Enstrüman seçin
+
+KARAKTER ÖZELLİKLERİ
+Her karakterin 5 temel özelliği vardır:
+- Zeka (Intelligence): Yetenekleri öğrenme hızını etkiler
+- Karizma (Charisma): Sosyal ilişkileri ve sahne performansını etkiler
+- Görünüm (Looks): İlk izlenimi ve bazı sosyal etkileşimleri etkiler
+- Şans (Luck): Rastgele olayları ve başarı oranlarını etkiler
+- Müzikalite (Musicality): Müzik kariyerindeki başarıyı etkiler
+
+TEMEL GÖSTERGELER
+- Sağlık (Health): 0-100 arası, düşükse hastaneye gitmeniz gerekir
+- Ruh Hali (Mood): 0-100 arası, aktivitelerinizin başarısını etkiler
+- Yorgunluk (Tiredness): Uyuyarak azaltılır
+- Açlık (Hunger): Yemek yiyerek giderilir
+- Susamışlık (Thirst): İçecek içerek giderilir
+
+PARA BİRİMİ VE EKONOMİ
+- Oyun para birimi: Popmundo Doları (M$)
+- Başlangıç parası: 2000 M$
+- Para kazanma yolları:
+  * İş bulup çalışmak
+  * Konser vermek
+  * Albüm/single satışları
+  * Ticaret yapmak
+  * Suç işlemek (riskli)
+
+İLK ADIMLAR
+1. Rehberleri okuyun (oyun içi 11 rehber)
+2. Arkadaş edinin (sosyal ağınızı genişletin)
+3. Bir iş bulun (düzenli gelir için)
+4. Yeteneklerinizi geliştirin
+5. Grup kurun veya bir gruba katılın
+6. İlk konserinizi planlayın
+
+ZAMAN KAVRAMI
+- 1 Popmundo yılı = 56 gerçek gün
+- 1 Popmundo ayı = 4-5 gerçek gün
+- Oyun gerçek zamanlı ilerler
+- Karakteriniz oyunda olmadığınızda da yaşamaya devam eder
+
+DENEYİM PUANLARI (XP)
+- Her hafta aktifliğe göre 1-3 XP kazanılır
+- XP kullanım alanları:
+  * Karakter özelliklerini geliştirme
+  * Sağlık/ruh hali artırma
+  * Yetenek geliştirme
+
+ÖNEMLİ İPUÇLARI
+- Düzenli giriş yapın (günde en az 1 kez)
+- Karakterinizin temel ihtiyaçlarını ihmal etmeyin
+- Sosyal ağınızı genişletin
+- Sabırlı olun, oyun uzun vadeli bir deneyimdir
+- Forumları ve wiki'yi aktif kullanın
